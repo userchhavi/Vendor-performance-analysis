@@ -3,7 +3,8 @@
 
 End-to-end analysis of vendor sales, purchasing and inventory using *SQL Server, Python and Power BI*.
 
-![Vendor Performance Dashboard](images/dashboard.png)
+<img width="1327" height="742" alt="Final_vendor_dashboard" src="https://github.com/user-attachments/assets/c7d9ac87-0291-4fd4-a3f0-cbd351fa6864" />
+
 
 ## Business problem
 A beverage distributor wants to know which vendors and brands drive sales, how dependent purchasing is on a few vendors, where stock is moving slowly, and which brands could benefit from promotions or pricing changes.
