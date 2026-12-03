@@ -1,4 +1,3 @@
-# Vendor-performance-analysis
 # Vendor Performance Analysis
 
 End-to-end analysis of vendor sales, purchasing and inventory using *SQL Server, Python and Power BI*.
@@ -50,8 +49,7 @@ Dataset and project outline follow the "Vendor Performance Data Analytics" tutor
 ## Limitations
 - The profit margin card shows the simple average of product margins (38.7%). Gross profit divided by sales is about 30.4%.
 - The two groups in the significance test are based on sales dollars per record, not on whole vendors.
-  By CHHAVI
-  Linkedin Profile Link https://www.linkedin.com/in/chhavi-chhavi-79ba7b268/
+ 
 
 ## Author
-*Chhavi*: [LinkedIn profile link]
+Chhavi:  https://www.linkedin.com/in/chhavi-chhavi-79ba7b268/
